@@ -1,6 +1,6 @@
 ---
 title: "Feedback That Fuels Growth: How to Give It, Hear It, and Use It"
-seoTitle: "Feedback That Fuels Growth | Serban Mare"
+seoTitle: "How to Give and Receive Feedback | Serban Mare"
 date: "November 24, 2026"
 excerpt: "Serban Mare and host Rupesh Parbhoo on why we resist feedback, how to hear it without getting defensive, and how to give it so it actually helps."
 tag: "Public Speaking"
@@ -62,8 +62,8 @@ Serban Mare is a professional speaker, program manager in the semiconductor indu
 Catch the full conversation on your favorite platform:
 
 - [Watch on YouTube](https://youtu.be/TBa__ipFIsw)
-- [Listen on Spotify](https://open.spotify.com/show/speak-arizona)
-- [Listen on Apple Podcasts](https://podcasts.apple.com/us/podcast/speak-arizona)
+- [Listen on Spotify](https://open.spotify.com/show/53gLq1FiWjTgPR4q9n7Kc4)
+- [Listen on Apple Podcasts](https://podcasts.apple.com/us/podcast/speak-arizona/id1463493084)
 
 New episodes drop every week. Subscribe so you never miss a courageous conversation.
 

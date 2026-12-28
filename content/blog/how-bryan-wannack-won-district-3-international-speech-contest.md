@@ -126,8 +126,8 @@ Bryan Wannack is the 2026 District 3 International Speech Contest champion. He i
 Catch the full conversation on your favorite platform:
 
 - [Watch on YouTube](https://youtu.be/L00I2kj0GJA)
-- [Listen on Spotify](https://open.spotify.com/show/speak-arizona)
-- [Listen on Apple Podcasts](https://podcasts.apple.com/us/podcast/speak-arizona)
+- [Listen on Spotify](https://open.spotify.com/show/53gLq1FiWjTgPR4q9n7Kc4)
+- [Listen on Apple Podcasts](https://podcasts.apple.com/us/podcast/speak-arizona/id1463493084)
 
 New episodes drop every week. Subscribe so you never miss a courageous conversation.
 

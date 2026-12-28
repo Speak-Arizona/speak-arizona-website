@@ -17,7 +17,7 @@ Eight years ago, Serban Mare could barely string two sentences together in front
 
 But it did. One speech changed everything. Serban felt the power of a message landing in a room and watched it shift how people thought. He wanted to do that on a bigger scale. He wanted to become a paid professional speaker.
 
-So he went all in. He got laid off and decided not to look for another job. Instead, he dedicated nine months to building a speaking business. He signed up for courses, hired coaches, applied to hundreds of podcasts before cracking the code on how to pitch himself. He spent weekends in his office from 5 a.m. to 5 p.m. grinding on outreach, crafting his keynote, and reaching out to anyone who would listen.
+So [he went all in](/news/biggest-risk-playing-it-safe-nate-burkhalter/). He got laid off and decided not to look for another job. Instead, he dedicated nine months to building a speaking business. He signed up for courses, hired coaches, applied to hundreds of podcasts before cracking the code on how to pitch himself. He spent weekends in his office from 5 a.m. to 5 p.m. grinding on outreach, crafting his keynote, and reaching out to anyone who would listen.
 
 It was not enough. The bookings were not coming fast enough to replace a full-time salary. He watched other professional speakers, people he admired, admit they were also struggling to pay their bills. If they could not make it work, how could he?
 
@@ -66,8 +66,8 @@ Serban Mare is a professional speaker, program manager in the semiconductor indu
 Catch the full conversation on your favorite platform:
 
 - [Watch on YouTube](https://youtu.be/QaVmuVc3hLE)
-- [Listen on Spotify](https://open.spotify.com/show/speak-arizona)
-- [Listen on Apple Podcasts](https://podcasts.apple.com/us/podcast/speak-arizona)
+- [Listen on Spotify](https://open.spotify.com/show/53gLq1FiWjTgPR4q9n7Kc4)
+- [Listen on Apple Podcasts](https://podcasts.apple.com/us/podcast/speak-arizona/id1463493084)
 
 New episodes drop every week. Subscribe so you never miss a courageous conversation.
 

@@ -2,7 +2,7 @@
 title: "The Biggest Risk Is Playing It Safe: From Engineer to American Ninja Warrior"
 seoTitle: "The Biggest Risk Is Playing It Safe | Nate Burkhalter"
 date: "December 8, 2026"
-excerpt: "Nate Burkhalter left a secure engineering career at Exxon Mobil to bet on himself. Here is what American Ninja Warrior and a reality TV win taught him about risk."
+excerpt: "Nate Burkhalter left a secure engineering career at Exxon Mobil to bet on himself. What American Ninja Warrior and a reality TV win taught him about risk."
 tag: "Resilience Stories"
 guest: "Nate Burkhalter"
 youtubeUrl: "https://youtu.be/KZElBzr-Y6A"
@@ -71,8 +71,8 @@ Nate Burkhalter is a speaker, events coach, and seven-time American Ninja Warrio
 Catch the full conversation on your favorite platform:
 
 - [Watch on YouTube](https://youtu.be/KZElBzr-Y6A)
-- [Listen on Spotify](https://open.spotify.com/show/speak-arizona)
-- [Listen on Apple Podcasts](https://podcasts.apple.com/us/podcast/speak-arizona)
+- [Listen on Spotify](https://open.spotify.com/show/53gLq1FiWjTgPR4q9n7Kc4)
+- [Listen on Apple Podcasts](https://podcasts.apple.com/us/podcast/speak-arizona/id1463493084)
 
 New episodes drop every week. Subscribe so you never miss a courageous conversation.
 

@@ -57,8 +57,8 @@ Amanda Barton (formerly Amanda Elmore) is an Olympic gold medalist, speaker, and
 Catch the full conversation on your favorite platform:
 
 - [Watch on YouTube](https://youtu.be/PzbEUA7SPwM)
-- [Listen on Spotify](https://open.spotify.com/show/speak-arizona)
-- [Listen on Apple Podcasts](https://podcasts.apple.com/us/podcast/speak-arizona)
+- [Listen on Spotify](https://open.spotify.com/show/53gLq1FiWjTgPR4q9n7Kc4)
+- [Listen on Apple Podcasts](https://podcasts.apple.com/us/podcast/speak-arizona/id1463493084)
 
 New episodes drop every week. Subscribe so you never miss a courageous conversation.
 

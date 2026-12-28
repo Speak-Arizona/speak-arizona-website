@@ -145,8 +145,8 @@ Don's advice is just as clear. Get involved. Find a mentor. And if you see poten
 Catch the full conversation on your favorite platform:
 
 - [Watch on YouTube](https://www.youtube.com/watch?v=ju6SVWBUl8s)
-- [Listen on Spotify](https://open.spotify.com/show/speak-arizona)
-- [Listen on Apple Podcasts](https://podcasts.apple.com/us/podcast/speak-arizona)
+- [Listen on Spotify](https://open.spotify.com/show/53gLq1FiWjTgPR4q9n7Kc4)
+- [Listen on Apple Podcasts](https://podcasts.apple.com/us/podcast/speak-arizona/id1463493084)
 
 Have a story about mentorship or finding your voice? Reach out at podcast [at] aztoastmasters.org.
 

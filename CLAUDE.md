@@ -182,8 +182,8 @@ cardImageAlt: "Alt text for card image (optional)"
 | LinkedIn | https://www.linkedin.com/showcase/speak-arizona/ |
 | Facebook | https://www.facebook.com/people/Speak-Arizona/61587110443189/ |
 | TikTok | https://www.tiktok.com/@speakarizona |
-| Spotify | https://open.spotify.com/show/speak-arizona |
-| Apple Podcasts | https://podcasts.apple.com/us/podcast/speak-arizona |
+| Spotify | https://open.spotify.com/show/53gLq1FiWjTgPR4q9n7Kc4 |
+| Apple Podcasts | https://podcasts.apple.com/us/podcast/speak-arizona/id1463493084 |
 | RSS | https://feed.podbean.com/speakarizona/feed.xml |
 
 ## Desktop / Mobile Rules

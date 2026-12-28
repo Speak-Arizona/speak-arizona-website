@@ -53,7 +53,7 @@ And finding stories is not as hard as people think. "If you're breathing, you've
 
 Damon also offered a piece of advice that has nothing to do with storytelling but everything to do with becoming a better leader. Ask your peers, your direct reports, and your leaders for advice on how you could be more effective. Not feedback. Advice. "People love to give advice," he said. "They hate to give feedback." Frame it as learning from their experience, and you will get far more honest and useful input than if you ask them to evaluate you directly.
 
-The through-line of the entire conversation was a lesson Damon learned from an old boss in New York more than 20 years ago. The boss said it in the blunt, few-words style that New York is known for: "Who cares what you think? It doesn't matter what you think." What matters is what everyone else thinks. Leadership is not about you. It is about how others experience you and whether they are moved to act.
+The through-line of the entire conversation was a lesson Damon learned from an old boss in New York more than 20 years ago. The boss said it in the blunt, few-words style that New York is known for: "Who cares what you think? It doesn't matter what you think." What matters is what everyone else thinks. [Leadership is not about you](/news/great-leaders-learn-to-follow-first-amanda-barton/). It is about how others experience you and whether they are moved to act.
 
 ---
 
@@ -72,8 +72,8 @@ Damon Bates is an executive coach with more than 30 years of leadership experien
 Catch the full conversation on your favorite platform:
 
 - [Watch on YouTube](https://youtu.be/0BRjcyH5lUw)
-- [Listen on Spotify](https://open.spotify.com/show/speak-arizona)
-- [Listen on Apple Podcasts](https://podcasts.apple.com/us/podcast/speak-arizona)
+- [Listen on Spotify](https://open.spotify.com/show/53gLq1FiWjTgPR4q9n7Kc4)
+- [Listen on Apple Podcasts](https://podcasts.apple.com/us/podcast/speak-arizona/id1463493084)
 
 New episodes drop every week. Subscribe so you never miss a courageous conversation.
 

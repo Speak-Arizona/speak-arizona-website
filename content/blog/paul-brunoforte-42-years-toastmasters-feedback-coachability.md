@@ -49,7 +49,7 @@ Being coachable, in Paul's world, is not about being polite. It is about action.
 
 At Dobson Ranch, when a speaker says "um" or "ah" or pauses too long, a marble gets dropped into a can. It is loud. It is immediate. And it works.
 
-A lot of clubs have softened this over the years. Some use a quiet clicker. Some just write the count down on paper. Paul thinks that is a mistake. The marble is the feedback. If you do not hear it, you do not know you are doing it. And if you do not know, you cannot fix it.
+A lot of clubs have softened this over the years. Some use a quiet clicker. Some just write the count down on paper. Paul thinks that is a mistake. [The marble is the feedback](/news/feedback-that-fuels-growth-serban-mare/). If you do not hear it, you do not know you are doing it. And if you do not know, you cannot fix it.
 
 "It's fun and it's helpful," Paul said. "Every time you hear an 'um' or an 'ah' or a pregnant pause, drop the marbles."
 
@@ -130,8 +130,8 @@ Paul Brunoforte, MBA, DTM, is the founder of the Olympic Method and a 42-year me
 Catch the full conversation on your favorite platform:
 
 - [Watch on YouTube](https://youtu.be/LfrPfOk9WRM)
-- [Listen on Spotify](https://open.spotify.com/show/speak-arizona)
-- [Listen on Apple Podcasts](https://podcasts.apple.com/us/podcast/speak-arizona)
+- [Listen on Spotify](https://open.spotify.com/show/53gLq1FiWjTgPR4q9n7Kc4)
+- [Listen on Apple Podcasts](https://podcasts.apple.com/us/podcast/speak-arizona/id1463493084)
 
 New episodes drop every week. Subscribe so you never miss a courageous conversation.
 
