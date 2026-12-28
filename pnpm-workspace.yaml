@@ -20,18 +20,23 @@ ignoredBuiltDependencies:
 # (10.15.0 as of 2026-09-01). That is exactly why the pins cannot sit in
 # package.json: a future bump to pnpm 11 would silently disarm them.
 #
-# Pins reviewed 2026-11-01.
+# Pins reviewed 2026-12-28.
 overrides:
-  # GHSA-g3hv-75wg-m249 (2026-10-30) lists every minimatch <11.0.1, but its bug
-  # (**/.. globParts amplification in firstPhasePreProcess, optimizationLevel>=2)
-  # does not exist in 3.x (checked: neither name appears in 3.1.5). 3.x cannot be
-  # forced to 11 either: eslint 9 calls require("minimatch") as a function. So
-  # minimatch@3 stays visible in the audit on purpose. Re-check each checkup for
-  # a corrected advisory range or an eslint that drops minimatch 3.
+  # eslint 9 calls require("minimatch") as a function, so the 3.x copy cannot be
+  # forced to 11. GHSA-g3hv-75wg-m249 used to list 3.1.5 as a false positive; it
+  # is no longer reported (checked 2026-12-28).
   minimatch@3: 3.1.5
-  # Same advisory, real here. Only typescript-estree uses 10.x, and only the
-  # named minimatch() call, which 11 keeps. Dev-only (lint).
-  minimatch@10: 11.0.3
+  # Only typescript-estree uses 10.x, and only the named minimatch() call, which
+  # 11 keeps. Dev-only (lint). GHSA-g3hv-75wg-m249 needs >=11.0.1;
+  # GHSA-cf2h-pxjq-68xw, GHSA-c859-jr93-m5j4 and GHSA-hqmv-qgp3-jx75 need >=11.0.8,
+  # GHSA-3924-r96c-gp9w needs >=11.0.10.
+  minimatch@10: 11.0.10
+  # GHSA-ghv9-86vm-4v8m, GHSA-m6qr-m48x-3xhh, GHSA-w3gc-668g-rf8f (Windows-only
+  # command injection), patched in 7.1.1. Via eslint. Dev-only.
+  cross-spawn@7: 7.1.2
+  # GHSA-rfgr-cjwv-66j6 covers BOTH lines: 6.x needs >=6.3.2, 7.x needs >=7.8.6.
+  semver@6: 6.3.2
+  semver@7: 7.8.6
   flatted: 3.4.2
   ajv@6: 6.15.0
   # GHSA-6j4f-fj2g-mc7p, GHSA-qhr7-859c-m2p7, GHSA-q2hr-2g5m-vwhr (all published
