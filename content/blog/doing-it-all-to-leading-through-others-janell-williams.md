@@ -79,7 +79,9 @@ Janell Carla Williams is a Region Advisor for Toastmasters International and for
 
 **Connect with Janell:**
 - LinkedIn: [Janell Carla Williams](https://www.linkedin.com/in/janell-carla-williams/)
+- Facebook: [Janell.Carla.Williams](https://www.facebook.com/Janell.Carla.Williams)
 - Instagram: [@jcw124](https://www.instagram.com/jcw124/)
+- Website: [Region Advisor Biography](https://www.toastmasters.org/Membership/Leadership/region-advisor-tools/2026-2027-region-advisors/janell-williams/)
 
 ---
 
