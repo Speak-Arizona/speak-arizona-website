@@ -17,6 +17,7 @@ export const metadata: Metadata = {
 
 const YOUTUBE_CHANNEL_ID = "UCZG0h9pQsTHWuo2Z_EkCDJA";
 const UPLOADS_PLAYLIST_ID = "UUZG0h9pQsTHWuo2Z_EkCDJA"; // UC → UU
+const LONG_FORM_PLAYLIST_ID = "UULFZG0h9pQsTHWuo2Z_EkCDJA"; // UC → UULF, uploads without Shorts
 
 // YouTube Shorts can run up to 3 minutes (raised from 60 seconds in Oct 2024),
 // and the API has no "is a Short" flag, so anything this long or shorter is
@@ -106,6 +107,41 @@ function durationToSeconds(iso: string): number {
   );
 }
 
+function decodeXml(value: string): string {
+  return value
+    .replace(/&quot;/g, '"')
+    .replace(/&#39;/g, "'")
+    .replace(/&amp;/g, "&");
+}
+
+// Newest full video episodes from a YouTube RSS feed. The feed has no durations,
+// but it links Shorts as /shorts/ID and everything else as /watch?v=ID.
+async function getRssEpisodes(feed: string): Promise<Video[]> {
+  const res = await fetch(`https://www.youtube.com/feeds/videos.xml?${feed}`, {
+    next: { revalidate: 3600 },
+  });
+  if (!res.ok) throw new Error(`YouTube RSS (${feed}): HTTP ${res.status}`);
+  const xml = await res.text();
+
+  const videos: Video[] = [];
+  for (const entry of xml.split("<entry>").slice(1)) {
+    if (videos.length === EPISODES_SHOWN) break;
+    const videoId = entry.match(/<yt:videoId>([^<]+)<\/yt:videoId>/)?.[1];
+    if (!videoId || entry.includes("youtube.com/shorts/" + videoId)) continue;
+    if (await isAudioOnly(videoId)) continue; // skip the podcast host's copies
+    videos.push({
+      videoId,
+      title: decodeXml(entry.match(/<title>([^<]+)<\/title>/)?.[1] || ""),
+      published: entry.match(/<published>([^<]+)<\/published>/)?.[1] || "",
+      description: decodeXml(
+        entry.match(/<media:description>([^<]*)<\/media:description>/)?.[1] || ""
+      ),
+      thumbnail: `https://i.ytimg.com/vi/${videoId}/mqdefault.jpg`,
+    });
+  }
+  return videos;
+}
+
 async function getVideos(): Promise<{ latest: Video | null; recent: Video[] }> {
   // Try YouTube Data API first
   if (YOUTUBE_API_KEY) {
@@ -178,41 +214,23 @@ async function getVideos(): Promise<{ latest: Video | null; recent: Video[] }> {
     }
   }
 
-  // RSS fallback (no API key)
-  try {
-    const RSS_URL = `https://www.youtube.com/feeds/videos.xml?channel_id=${YOUTUBE_CHANNEL_ID}`;
-    const res = await fetch(RSS_URL, { next: { revalidate: 3600 } });
-    const xml = await res.text();
-    const entries = xml.split("<entry>").slice(1);
-
-    // The RSS feed carries no duration, so Shorts can't be filtered out here the
-    // way the API path does — acceptable because RSS is only the fallback used
-    // when the API is unavailable. (The old /shorts/ URL check was a no-op: this
-    // feed always uses watch?v= links.)
-    const fullVideos: Video[] = [];
-    for (const entry of entries) {
-      const idMatch = entry.match(/<yt:videoId>([^<]+)<\/yt:videoId>/);
-      const titleMatch = entry.match(/<title>([^<]+)<\/title>/);
-      const publishedMatch = entry.match(/<published>([^<]+)<\/published>/);
-      const descMatch = entry.match(/<media:description>([^<]*)<\/media:description>/);
-      if (idMatch) {
-        fullVideos.push({
-          videoId: idMatch[1],
-          title: (titleMatch?.[1] || "").replace(/&amp;/g, "&").replace(/&quot;/g, '"').replace(/&#39;/g, "'"),
-          published: publishedMatch?.[1] || "",
-          description: (descMatch?.[1] || "").replace(/&amp;/g, "&").replace(/&quot;/g, '"').replace(/&#39;/g, "'"),
-          thumbnail: `https://i.ytimg.com/vi/${idMatch[1]}/mqdefault.jpg`,
-        });
+  // RSS fallback (no API key, or the API failed). The full-length playlist is
+  // tried first; the channel feed, which mixes in Shorts, is the backup in case
+  // YouTube ever drops that undocumented playlist.
+  for (const feed of [
+    `playlist_id=${LONG_FORM_PLAYLIST_ID}`,
+    `channel_id=${YOUTUBE_CHANNEL_ID}`,
+  ]) {
+    try {
+      const videos = await getRssEpisodes(feed);
+      if (videos.length > 0) {
+        return { latest: videos[0], recent: videos.slice(1) };
       }
+    } catch {
+      // Try the next feed
     }
-
-    return {
-      latest: fullVideos[0] || null,
-      recent: fullVideos.slice(1, EPISODES_SHOWN),
-    };
-  } catch {
-    return { latest: null, recent: [] };
   }
+  return { latest: null, recent: [] };
 }
 
 export default async function Home() {
